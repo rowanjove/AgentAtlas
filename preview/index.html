@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>AgentAtlas · 知识图谱与仿真实验</title>
+<style>
+*{box-sizing:border-box}body{color:#173832;background:#f5f6ef;margin:0;font:16px/1.7 system-ui,sans-serif}
+main{margin:auto;max-width:1120px;padding:4vw}header,.row{display:flex;align-items:center;justify-content:space-between;gap:12px}
+a,small{color:#216654}header{border-bottom:1px solid #cad6ce;padding-bottom:14px}header b{font-size:22px}
+h1{font-size:clamp(26px,4vw,44px);letter-spacing:-.035em;margin:32px 0 4px}h2{font-size:24px;margin:18px 0 6px}p{margin:6px 0 18px}
+.grid{display:grid;grid-template-columns:1.08fr 1fr;gap:18px;margin-top:28px}section{min-width:0;border:1px solid #d3ddd6;border-radius:18px;padding:clamp(16px,3vw,30px);background:white}
+select,button{font:inherit;width:100%;border-radius:8px;border:1px solid #b3c9be;background:#f8faf7;padding:8px;color:inherit;cursor:pointer}
+label{display:block;margin:0 0 9px;font-size:14px}button{width:auto;margin:4px 5px 4px 0;padding:6px 12px;font-size:14px}
+button:enabled:hover,button.next{color:white;background:#0e5b4d}button:disabled{opacity:.45;cursor:auto}
+.links{margin:0 0 16px;border-left:2px solid #93bda7;padding-left:12px}.demo{background:#123d35;color:white}.demo select,.demo button{background:#24554a;border-color:#699488}
+.demo button.next{background:#d6f4ad;color:#153e32}.demo small{color:#c2eed6}.demo p{overflow-wrap:anywhere;min-height:110px}
+progress{width:100%;margin:24px 0 4px;accent-color:#b2ec9e}footer{margin:18px 0;color:#527468;font-size:14px}
+@media(max-width:760px){.grid{grid-template-columns:1fr}main{padding:18px}.demo p{min-height:0}}
+</style></head>
+<body><main><header><b>AgentAtlas</b><a href="https://github.com/rowanjove/AgentAtlas/releases/latest">下载完整桌面版 ↗</a></header>
+<h1>探索智能体如何做决定</h1><p id="intro">正在载入知识图谱…</p>
+<div class="grid" hidden id="panels"><section><label for="topic">01　浏览知识图谱</label><select id="topic"></select>
+<h2 id="name"></h2><p id="summary"></p><div id="links"></div></section>
+<section class="demo"><label for="lab">02　逐步回放仿真实验</label><select id="lab"></select>
+<progress id="progress" aria-label="步骤"></progress><div aria-live="polite"><small id="count"></small><h2 id="step"></h2><p id="detail"></p></div>
+<div class="row"><button id="prev">上一步</button><button id="reset">从头开始</button><button class="next" id="next">下一步 →</button></div>
+</section></div><footer>静态预览 · 固定种子 42 · 所有步骤均为仿真。无需 API Key，不会执行工具或保存学习记录。</footer>
+</main><script src="preview.js"></script></body></html>

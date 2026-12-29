@@ -4,6 +4,8 @@
 
 # AgentAtlas
 
+[Explore the graph and simulated labs in Chinese](https://rowanjove.github.io/AgentAtlas/)
+
 **Offline-Ready AI Agent Engineering Knowledge, Graph & Simulation Workbench**
 
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)

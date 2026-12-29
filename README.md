@@ -4,6 +4,8 @@
 
 # AgentAtlas
 
+[在线体验知识图谱与仿真回放](https://rowanjove.github.io/AgentAtlas/)
+
 **离线可用的 AI Agent 工程学习、知识图谱与机制仿真工作台**
 
 [![License](https://img.shields.io/badge/License-Apache_2.0-blue.svg)](LICENSE)
